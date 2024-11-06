@@ -34,7 +34,7 @@ Root
 For statefile management:
 <br>
 <img src="https://github.com/user-attachments/assets/49089fad-d4e1-4fed-b90c-cc4c141951a1" alt="context-diagram-commonstg" height="300" width="700"/>
-<br><br>
+<br>
 For resources deployment:
 <br>
 <img src="https://github.com/user-attachments/assets/2dd94963-875a-4173-863d-59ac11db97fe" alt="context-diagram-RG" height="400" width="500"/>
