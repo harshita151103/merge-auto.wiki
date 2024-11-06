@@ -31,60 +31,39 @@ Root
 # Technical Architecture
 
 ## Context Diagram
-![context-diagram-commonstg drawio](https://github.com/user-attachments/assets/49089fad-d4e1-4fed-b90c-cc4c141951a1)
-![context-diagram-RG drawio](https://github.com/user-attachments/assets/2dd94963-875a-4173-863d-59ac11db97fe)
+For statefile management:
+<br>
+<img src="https://github.com/user-attachments/assets/49089fad-d4e1-4fed-b90c-cc4c141951a1" alt="context-diagram-commonstg" height="300" width="700"/>
+<br><br>
+For resources deployment:
+<br>
+<img src="https://github.com/user-attachments/assets/2dd94963-875a-4173-863d-59ac11db97fe" alt="context-diagram-RG" height="400" width="500"/>
+
+# Repository Details
+
+## LIGHTHOUSE
+- **Resource Group :** `rgpazewnaeplighthouse`
+- **Subscription :** Maersk LS DevOps NOSS Management Prod 01
+- **Repository :** [nae-noss-management](https://github.com/Maersk-Global/nae-noss-management)
+- **Environment :** `prod`
+
+## MAESTRO
+- **Resource Group (RG):** `rgpazewdcpfirewall`
+- **Subscription (Sub):** Maersk LS DevOps Maestro Data Platform NonProd 01
+- **Repository (Repo):** [nae-maestro-network](https://github.com/Maersk-Global/nae-maestro-network)
+- **Environment (Env):** `nonprod`
+<br>
+<img src="https://github.com/user-attachments/assets/82944283-38e2-4fe9-bf83-c9557591e313" alt="image" height "300" width="500"/>
 
 
 
+## SAP
+- **Resource Group :** `rgpazewnaedsap`
+- **Subscription :** Maersk LS DevOps NAE CNLZ Non Prod 01
+- **Repository :** [cloud-network-landing-zone-terraform-deploy](https://github.com/Maersk-Global/cloud-network-landing-zone-terraform-deploy)](https://github.com/Maersk-Global/cloud-network-landing-zone-terraform-deploy)
+- **Environment (Env):** `dev`
 
 
-
-## HA Design
-- **GitHub Actions**: Redundant runners for high availability.
-- **Terraform State Management**: Remote state storage with versioning and locking.
-- **Airflow**: High availability setup for Airflow components (e.g., multiple schedulers and workers).
-- **Cloud Resources**: Ensure HA setup in Terraform configurations (e.g., multi-zone deployments, load balancers).
-
-## Security
-- **Secrets Management**: Use GitHub Secrets and Airflow Variables for secure storage of credentials.
-- **IAM Policies**: Apply the principle of least privilege for access control.
-- **Auditing and Logging**: Enable comprehensive logging and monitoring for GitHub Actions, Airflow, and infrastructure changes.
-
-## Testing Requirements
-
-### 1. **Unit Testing**
-   - **Objective**: Ensure that individual components of ProviGenius function correctly in isolation.
-   - **Tools**: `unittest`, `pytest`
-   - **Scope**:
-     - Test API endpoints for expected inputs and outputs.
-     - Validate business logic in backend services.
-     - Check error handling and edge cases.
-   - **Execution**: Integrated into the build pipeline to run automatically with each commit.
-
-### 2. **Integration Testing with Behavior-Driven Development (BDD) Testing**
-   - **Objective**: Ensure that the system behaves as expected based on user stories and acceptance criteria.
-   - **Tools**: `Behave`
-   - **Scope**:
-     - Define user scenarios and steps.
-     - Automate tests to validate these scenarios.
-   - **Execution**: Integrated into the CI/CD pipeline.
-
-### 3. **Manual Testing**
-   - **Objective**: Perform comprehensive tests that are difficult to automate, ensuring the system works as intended from the UI to the device configuration.
-   - **Scope**:
-     - Exploratory testing to uncover edge cases.
-     - User acceptance testing (UAT) with real-world scenarios.
-   - **Execution**: Conducted by QA engineers and stakeholders before major releases.
-
-### 4. **End-to-End (E2E) Testing**
-   - **Objective**: Validate the complete workflow from the frontend UI to device configuration via NSP.
-   - **Tools**: `Selenium`
-   - **Scope**:
-     - Simulate user interactions on the frontend.
-     - Verify API calls and responses.
-     - Ensure correct configuration application on network devices.
-     - Check error handling and system responses.
-   - **Execution**: Conducted manually and automatically. Automated tests run in CI/CD pipeline; manual tests performed for major releases.
 
 ## SRE & TCO
 
@@ -128,16 +107,7 @@ Root
 ## References
 - **Public References**: Any public documentation or resources used as references.
 
-
-## E2E Artifacts
-- Include all relevant artifacts, including Terraform scripts, GitHub Actions workflows, Airflow DAGs, and associated documentation.
-
 ## Acronyms & Abbreviations
 - **IaC**: Infrastructure as Code
 - **CI/CD**: Continuous Integration/Continuous Deployment
-- **HA**: High Availability
-- **TCO**: Total Cost of Ownership
-- **KPI**: Key Performance Indicator
-- **SRE**: Site Reliability Engineering
-- **DAG**: Directed Acyclic Graph
 - **PR**: Pull Request
