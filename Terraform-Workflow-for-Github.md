@@ -33,11 +33,11 @@ Root
 ## Context Diagram
 For statefile management:
 <br>
-<img src="https://github.com/user-attachments/assets/49089fad-d4e1-4fed-b90c-cc4c141951a1" alt="context-diagram-commonstg" height="300" width="700"/>
+<img src="https://github.com/user-attachments/assets/d88925bc-228d-4171-b66f-5b64f4520eed" alt="context-diagram-commonstg" height="300" width="500"/>
 <br>
 For resources deployment:
 <br>
-<img src="https://github.com/user-attachments/assets/2dd94963-875a-4173-863d-59ac11db97fe" alt="context-diagram-RG" height="400" width="500"/>
+<img src="https://github.com/user-attachments/assets/c8b24c8c-feb3-40a7-b0fa-ada44023ef47" alt="context-diagram-RG" height="500" width="500"/>
 
 # Repository Details
 
@@ -48,10 +48,10 @@ For resources deployment:
 - **Environment :** `prod`
 
 ## MAESTRO
-- **Resource Group (RG):** `rgpazewdcpfirewall`
-- **Subscription (Sub):** Maersk LS DevOps Maestro Data Platform NonProd 01
-- **Repository (Repo):** [nae-maestro-network](https://github.com/Maersk-Global/nae-maestro-network)
-- **Environment (Env):** `nonprod`
+- **Resource Group :** `rgpazewdcpfirewall`
+- **Subscription :** Maersk LS DevOps Maestro Data Platform NonProd 01
+- **Repository :** [nae-maestro-network](https://github.com/Maersk-Global/nae-maestro-network)
+- **Environment :** `nonprod`
 <br>
 <img src="https://github.com/user-attachments/assets/82944283-38e2-4fe9-bf83-c9557591e313" alt="image" height "300" width="500"/>
 
@@ -60,8 +60,8 @@ For resources deployment:
 ## SAP
 - **Resource Group :** `rgpazewnaedsap`
 - **Subscription :** Maersk LS DevOps NAE CNLZ Non Prod 01
-- **Repository :** [cloud-network-landing-zone-terraform-deploy](https://github.com/Maersk-Global/cloud-network-landing-zone-terraform-deploy)](https://github.com/Maersk-Global/cloud-network-landing-zone-terraform-deploy)
-- **Environment (Env):** `dev`
+- **Repository :** [cloud-network-landing-zone-terraform-deploy](https://github.com/Maersk-Global/cloud-network-landing-zone-terraform-deploy)
+- **Environment :** `dev`
 
 
 
