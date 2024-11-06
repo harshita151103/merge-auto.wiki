@@ -2,7 +2,7 @@
 The objective is to automate the provisioning of cloud resources using Terraform through GitHub Actions This setup will streamline infrastructure deployment and ensure consistent configurations across environments.
 
 # Solution Overview
-The solution will leverage GitHub Actions for executing Terraform scripts.
+In this documentation, we will outline the steps taken to achieve this automation, detailing each repository deployed as part of the setup. These repositories form the foundation of our automated infrastructure, enabling repeatable and scalable cloud resource management across multiple environments. The solution leverages Terraform for infrastructure as code (IaC) and GitHub Actions to automate deployment workflows.
 
 # Detailed Design
 
@@ -31,17 +31,12 @@ Root
 # Technical Architecture
 
 ## Context Diagram
-
-![image](https://github.com/user-attachments/assets/8f4a570a-0a2c-4add-be5b-547628e85488)
-
-## Container Diagram
-
-![image](https://github.com/user-attachments/assets/2c0eee43-8940-47f8-bc3e-afc602323b03)
+![context-diagram-commonstg drawio](https://github.com/user-attachments/assets/49089fad-d4e1-4fed-b90c-cc4c141951a1)
+![context-diagram-RG drawio](https://github.com/user-attachments/assets/2dd94963-875a-4173-863d-59ac11db97fe)
 
 
-## Component Diagram
 
-![image](https://github.com/user-attachments/assets/b3a5b251-3121-4fb9-9f89-4e84712d8b47)
+
 
 
 ## HA Design
