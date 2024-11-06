@@ -1,5 +1,5 @@
 # Problem Statement
-The objective is to automate the provisioning of cloud resources using Terraform through GitHub Actions This setup will streamline infrastructure deployment and ensure consistent configurations across environments.
+The objective is to automate the provisioning of cloud resources using Terraform through GitHub Actions. This setup will streamline infrastructure deployment and ensure consistent configurations across environments.
 
 # Solution Overview
 In this documentation, we will outline the steps taken to achieve this automation, detailing each repository deployed as part of the setup. These repositories form the foundation of our automated infrastructure, enabling repeatable and scalable cloud resource management across multiple environments. The solution leverages Terraform for infrastructure as code (IaC) and GitHub Actions to automate deployment workflows.
@@ -72,10 +72,6 @@ For resources deployment:
 - **Provisioning Time**: Time taken to provision resources.
 - **Incident Rate**: Number of incidents related to workflow execution and infrastructure provisioning.
 
-### Total Cost of Ownership - TODO
-
-## Non-Functional
-
 ### Volume
 - **Number of Deployments**: Expected deployment frequency.
 - **Number of Resources**: Volume of resources managed by Terraform.
@@ -89,18 +85,18 @@ For resources deployment:
 - **Details and Agreements**: Define roles, responsibilities, access controls, and approval workflows.
 
 ## Design Decisions
-- Admiral to manage actual Resource Group creation.
 - Selection of cloud provider and Terraform modules.
-- Specific Airflow deployment configurations, Separate Dryrun and Commit Dags.
+- Raising a PR, and the PR has to be approved.
 
 ## Risks
 - Potential for misconfigurations leading to security issues.
 - Risk of service outages during migration or automation failures.
 - Partial deployed resources by terraform apply.
 
-## Dependencies - TODO
+## Dependencies
 - Dependence on cloud provider services and GitHub Actions availability.
-- Dependence on Airflow for automated workflow execution.
+- Dependence on subscription details.
+
 
 ## Review Comments & Decisions - TODO
 
